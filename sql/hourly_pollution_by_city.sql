@@ -3,4 +3,4 @@
 SELECT date, hour, parameter_id, ROUND(avg_value, 1) as value
 FROM fact_city_pollution
 WHERE city = 'Antwerpen'
-ORDER BY date, hour;
+ORDER BY date DESC, hour DESC;

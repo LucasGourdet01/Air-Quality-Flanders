@@ -66,24 +66,28 @@ AIR-QUALITY-FLANDERS/
 
 You can run the pipeline step-by-step as follows:
 
+
 ```bash
+# 0. Install necessary requirements
+pip install -r  requirements.txt
+
 # 1. Fetch and store station metadata
-python3 scripts/01_fetch_stations.py
+python scripts/01_fetch_stations.py
 
 # 2. Fetch timeseries data for selected pollutants and stations
-python3 scripts/02_fetch_timeseries.py
+python scripts/02_fetch_timeseries.py
 
 # 3. Aggregate data into city-level fact table
-python3 scripts/03_aggregate_city_pollution.py
+python scripts/03_aggregate_city_pollution.py
 
 # 4. Run business-focused queries (Top 10, hourly view, station coverage)
-python3 scripts/04_run_analysis.py
+python scripts/04_run_analysis.py
 
 # 5. (Optional) Generate date dimension
-python3 scripts/05_generate_dim_date.py
+python scripts/05_generate_dim_date.py
 
 # 6. (Optional) Export final tables to CSV for Power BI
-python3 scripts/06_export_powerbi_data.py
+python scripts/06_export_powerbi_data.py
 
 Business Questions Answered
 
